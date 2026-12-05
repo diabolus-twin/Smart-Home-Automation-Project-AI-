@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home HEMS",
+  "description": "Intelligent Smart Home Energy Management and Decision-Making Engine based on Hierarchical DRL and MILP",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
